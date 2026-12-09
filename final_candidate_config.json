@@ -1,0 +1,15 @@
+{
+  "candidate": "SOFT_BEST",
+  "decision": "standalone",
+  "components": {
+    "LGB": 0.6,
+    "CAT_D": 0.4
+  },
+  "threshold": 0.1434815000723551,
+  "target_fpr": 0.01,
+  "threshold_source": "development",
+  "selection_policy": "conservative_baseline",
+  "check_used_for_diagnostics": true,
+  "test_used": false,
+  "status": "candidate_frozen"
+}

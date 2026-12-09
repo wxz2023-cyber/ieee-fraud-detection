@@ -1,0 +1,4 @@
+model,max_gap,mean_gap,mismatch_count,alert_mismatch_count
+LGB,0.0,0.0,0,
+CAT_D,0.0,0.0,0,
+SOFT_BEST,3.469446951953614e-18,3.821071852009104e-23,0,0.0
